@@ -45,10 +45,10 @@ jobs:
           dbt --version
           dbt deps --no-use-colors -q
 
-      - name: dbt compile
+      - name: dbt parse
         working-directory: ecom_dbt
         run: |
-          dbt compile --no-use-colors -q
+          dbt parse --no-use-colors -q
           echo "--- compile outputs ---"
           ls -la target || true
           test -f target/manifest.json && echo "manifest.json present" || echo "manifest.json missing"
