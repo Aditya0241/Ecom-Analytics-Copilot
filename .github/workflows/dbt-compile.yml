@@ -9,6 +9,8 @@ on:
 jobs:
   compile:
     runs-on: ubuntu-latest
+    env:
+      DBT_PROFILES_DIR: ${{ github.workspace }}/ecom_dbt
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -45,8 +47,6 @@ jobs:
 
       - name: dbt compile
         working-directory: ecom_dbt
-        env:
-          DBT_PROFILES_DIR: ${{ github.workspace }}/ecom_dbt  # compile doesn't need a real connection
         run: |
           dbt compile --no-use-colors -q
           echo "--- compile outputs ---"

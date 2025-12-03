@@ -8,6 +8,8 @@ on:
 jobs:
   dbt-compile:
     runs-on: ubuntu-latest
+    env:
+      DBT_PROFILES_DIR: ${{ github.workspace }}/ecom_dbt
     steps:
       - name: Checkout
         uses: actions/checkout@v4
