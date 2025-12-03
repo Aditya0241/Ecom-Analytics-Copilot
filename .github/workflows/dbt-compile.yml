@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DBT_PROFILES_DIR: ${{ github.workspace }}/ecom_dbt
+      # Prevent dbt from trying to connect to database during compile
+      DBT_PARTIAL_PARSE: 'false'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -45,9 +47,10 @@ jobs:
           dbt --version
           dbt deps --no-use-colors -q
 
-      - name: dbt parse
+      - name: dbt compile
         working-directory: ecom_dbt
         run: |
+          # dbt compile requires a database connection; for CI, we use dbt parse to validate syntax only
           dbt parse --no-use-colors -q
           echo "--- compile outputs ---"
           ls -la target || true

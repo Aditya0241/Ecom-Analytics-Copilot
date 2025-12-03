@@ -609,3 +609,69 @@ drop view if exists "ecom_db"."public"."top_states_sales__dbt_backup" cascade
 [0m17:30:58.034706 [debug] [MainThread]: Command `dbt run` succeeded at 17:30:58.034706 after 7.86 seconds
 [0m17:30:58.045257 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002416AE32600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002416AE33D70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002416BB56E70>]}
 [0m17:30:58.045257 [debug] [MainThread]: Flushing usage events
+[0m14:17:41.298425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D2F02FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D52412B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D5241190>]}
+
+
+============================== 14:17:41.303235 | d8426866-41c5-406b-8978-cf92a90d14a1 ==============================
+[0m14:17:41.303235 [info ] [MainThread]: Running with dbt=1.10.15
+[0m14:17:41.303235 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'profiles_dir': '.', 'static_parser': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'invocation_command': 'dbt compile --profiles-dir .', 'log_cache_events': 'False', 'introspect': 'True', 'printer_width': '80', 'quiet': 'False', 'target_path': 'None', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_path': 'C:\\Users\\Aditya Reddy\\Desktop\\Ecom-Analytics-CoPilot\\ecom_dbt\\logs', 'partial_parse': 'True', 'version_check': 'True', 'no_print': 'None', 'warn_error': 'None', 'empty': 'False', 'use_colors': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m14:17:41.621795 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D532E940>]}
+[0m14:17:41.694414 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D51F2EB0>]}
+[0m14:17:41.694414 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m14:17:42.053332 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m14:17:42.206707 [info ] [MainThread]: Unable to do partial parsing because of a version mismatch
+[0m14:17:42.206707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D48E0820>]}
+[0m14:17:44.474743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D6C7C130>]}
+[0m14:17:44.537410 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Aditya Reddy\Desktop\Ecom-Analytics-CoPilot\ecom_dbt\target\manifest.json
+[0m14:17:44.558300 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Aditya Reddy\Desktop\Ecom-Analytics-CoPilot\ecom_dbt\target\semantic_manifest.json
+[0m14:17:44.610199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D6CDC3A0>]}
+[0m14:17:44.610199 [info ] [MainThread]: Found 2 models, 2 data tests, 447 macros
+[0m14:17:44.610199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd8426866-41c5-406b-8978-cf92a90d14a1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D6C56DF0>]}
+[0m14:17:44.610199 [info ] [MainThread]: 
+[0m14:17:44.618198 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:17:44.619213 [info ] [MainThread]: 
+[0m14:17:44.620311 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:17:44.620894 [debug] [ThreadPool]: Acquiring new postgres connection 'list_dummy_db_public'
+[0m14:17:48.336594 [debug] [ThreadPool]: Using postgres connection "list_dummy_db_public"
+[0m14:17:48.336594 [debug] [ThreadPool]: On list_dummy_db_public: BEGIN
+[0m14:17:48.336594 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:17:50.336835 [debug] [ThreadPool]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "127.0.0.1", port 5432 failed: timeout expired
+
+[0m14:17:52.354142 [debug] [ThreadPool]: Postgres adapter: Error running SQL: BEGIN
+[0m14:17:52.355247 [debug] [ThreadPool]: Postgres adapter: Rolling back transaction.
+[0m14:17:52.355247 [debug] [ThreadPool]: Postgres adapter: Error running SQL: macro list_relations_without_caching
+[0m14:17:52.355247 [debug] [ThreadPool]: Postgres adapter: Rolling back transaction.
+[0m14:17:52.355247 [debug] [ThreadPool]: On list_dummy_db_public: No close available on handle
+[0m14:17:52.363928 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:17:52.364251 [debug] [MainThread]: Connection 'list_dummy_db_public' was properly closed.
+[0m14:17:52.364251 [error] [MainThread]: Encountered an error:
+Database Error
+  connection to server at "127.0.0.1", port 5432 failed: timeout expired
+  
+[0m14:17:52.370010 [debug] [MainThread]: Command `dbt compile` failed at 14:17:52.369001 after 11.25 seconds
+[0m14:17:52.370671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D2F02FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D6D10A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B8D6D79A30>]}
+[0m14:17:52.370671 [debug] [MainThread]: Flushing usage events
+[0m14:17:52.531745 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:19:57.746301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B424DA6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B4380AF70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B4380ACD0>]}
+
+
+============================== 14:19:57.749250 | 343fed00-45b1-4711-9841-252c146de20f ==============================
+[0m14:19:57.749250 [info ] [MainThread]: Running with dbt=1.10.15
+[0m14:19:57.749250 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'profiles_dir': '.', 'log_format': 'default', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt parse --profiles-dir .', 'introspect': 'True', 'printer_width': '80', 'quiet': 'False', 'target_path': 'None', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_path': 'C:\\Users\\Aditya Reddy\\Desktop\\Ecom-Analytics-CoPilot\\ecom_dbt\\logs', 'partial_parse': 'True', 'version_check': 'True', 'no_print': 'None', 'warn_error': 'None', 'empty': 'None', 'cache_selected_only': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m14:19:57.965850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '343fed00-45b1-4711-9841-252c146de20f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B4384C850>]}
+[0m14:19:58.033824 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '343fed00-45b1-4711-9841-252c146de20f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B428580D0>]}
+[0m14:19:58.036355 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m14:19:58.236556 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m14:19:58.449372 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:19:58.457299 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:19:58.489966 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '343fed00-45b1-4711-9841-252c146de20f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B44E68130>]}
+[0m14:19:58.489966 [info ] [MainThread]: Performance info: C:\Users\Aditya Reddy\Desktop\Ecom-Analytics-CoPilot\ecom_dbt\target\perf_info.json
+[0m14:19:58.561861 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Aditya Reddy\Desktop\Ecom-Analytics-CoPilot\ecom_dbt\target\manifest.json
+[0m14:19:58.565588 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Aditya Reddy\Desktop\Ecom-Analytics-CoPilot\ecom_dbt\target\semantic_manifest.json
+[0m14:19:58.567240 [debug] [MainThread]: Command `dbt parse` succeeded at 14:19:58.567240 after 0.92 seconds
+[0m14:19:58.567240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B424DA6A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B405D5310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018B44E81220>]}
+[0m14:19:58.567240 [debug] [MainThread]: Flushing usage events
+[0m14:19:58.750692 [debug] [MainThread]: An error was encountered while trying to flush usage events

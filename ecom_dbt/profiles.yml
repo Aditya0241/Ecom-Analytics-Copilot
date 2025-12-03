@@ -2,12 +2,13 @@ ecom_dbt:
   outputs:
     dev:
       type: postgres
-      host: localhost
-      user: postgres
-      password: password
+      host: 127.0.0.1
+      user: dummy_user
+      password: dummy_password
       port: 5432
-      dbname: postgres
+      dbname: dummy_db
       schema: public
-      threads: 4
+      threads: 1
       keepalives_idle: 0
+      connect_timeout: 1
   target: dev
