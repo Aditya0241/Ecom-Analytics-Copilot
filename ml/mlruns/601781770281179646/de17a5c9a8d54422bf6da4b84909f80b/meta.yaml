@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Aditya%20Reddy/Desktop/Ecom-Analytics-CoPilot-main/ml/mlruns/601781770281179646/de17a5c9a8d54422bf6da4b84909f80b/artifacts
+end_time: 1764715787929
+entry_point_name: ''
+experiment_id: '601781770281179646'
+lifecycle_stage: active
+run_id: de17a5c9a8d54422bf6da4b84909f80b
+run_name: logreg_baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764715780351
+status: 3
+tags: []
+user_id: Aditya Reddy

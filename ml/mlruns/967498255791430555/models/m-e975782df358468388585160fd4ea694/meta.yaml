@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Aditya%20Reddy/Desktop/Ecom-Analytics-CoPilot-main/ml/mlruns/967498255791430555/models/m-e975782df358468388585160fd4ea694/artifacts
+creation_timestamp: 1764716675958
+experiment_id: '967498255791430555'
+last_updated_timestamp: 1764716680953
+model_id: m-e975782df358468388585160fd4ea694
+model_type: null
+name: model
+source_run_id: d23812c177514f019522103aed62efc4
+status: 2
+status_message: null

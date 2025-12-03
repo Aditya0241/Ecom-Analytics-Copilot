@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/Aditya%20Reddy/Desktop/Ecom-Analytics-CoPilot-main/ml/mlruns/967498255791430555/models/m-e975782df358468388585160fd4ea694/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.6.0
+model_id: m-e975782df358468388585160fd4ea694
+model_size_bytes: 1432
+model_uuid: m-e975782df358468388585160fd4ea694
+prompts: null
+run_id: d23812c177514f019522103aed62efc4
+utc_time_created: '2025-12-02 23:04:36.006281'
